@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
@@ -10,6 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
+
 <body>
     <!-- Loading Screen -->
     <div id="loader" class="loader">
@@ -27,16 +29,20 @@
     <!-- Main Canvas Container -->
     <div id="canvas-container" class="canvas-container">
         <canvas id="animation-canvas"></canvas>
-        
+
         <!-- Subtle Depth Overlay -->
         <div class="depth-overlay"></div>
-        
+
         <!-- Scroll Indicator -->
         <div id="scroll-indicator" class="scroll-indicator">
             <div class="scroll-mouse">
                 <div class="scroll-wheel"></div>
             </div>
             <span>Scroll to explore</span>
+            <div class="creator-banner">
+                <span class="creator-text">Created by</span>
+                <span class="creator-name">Shiven Bist</span>
+            </div>
         </div>
     </div>
 
@@ -50,4 +56,5 @@
 
     <script src="scroll-animation.js"></script>
 </body>
+
 </html>

@@ -325,3 +325,44 @@ body {
         transition: none;
     }
 }
+
+/* ============================================
+   Creator Banner
+   ============================================ */
+
+.creator-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    margin-top: 0.75rem;
+}
+
+.creator-text {
+    font-size: 0.7rem;
+    color: var(--text-secondary);
+    letter-spacing: 0.05em;
+}
+
+.creator-name {
+    font-size: 0.7rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+@media (max-width: 768px) {
+    .creator-banner {
+        margin-top: 0.5rem;
+    }
+
+    .creator-text {
+        font-size: 0.6rem;
+    }
+
+    .creator-name {
+        font-size: 0.6rem;
+    }
+}
